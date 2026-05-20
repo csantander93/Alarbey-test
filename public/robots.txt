@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /private/
+
+Sitemap: https://alarbey.com/sitemap.xml
+Host: https://alarbey.com
